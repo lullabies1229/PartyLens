@@ -1,0 +1,8 @@
+{
+  "name": "Copy of PartyLens AI",
+  "description": "An intelligent multi-cam party photography app that auto-captures moments, syncs across devices, and uses AI to generate cinematic highlight reels with music.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
